@@ -3,3 +3,7 @@
 * 1. 자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 
+***
+https://github.com/heegyun/HRD_Java
+프로그래머스, codeup(문제 테스트)
+
