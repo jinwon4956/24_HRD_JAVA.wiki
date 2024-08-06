@@ -4,6 +4,6 @@
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 
 ***
-https://github.com/heegyun/HRD_Java
+https://github.com/heegyun/HRD_Java(교수님 홈페이지 깃허브)
 프로그래머스, codeup(문제 테스트)
-
+https://www.eclipse.org/downloads/download.php?file=/oomph/epp/2024-06/R/eclipse-inst-jre-win64.exe&mirror_id=1248(이클립스)
