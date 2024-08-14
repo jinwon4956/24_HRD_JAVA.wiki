@@ -12,3 +12,7 @@ https://www.eclipse.org/downloads/download.php?file=/oomph/epp/2024-06/R/eclipse
 
 ## 자바02
 * 조건문
+## 자바 입출력(INput Oup_
+1) 스트림이란 1> DATAsource(File,Keyboard,원격 컴퓨터): 데이터의 근원(소스)
+2)DATA Destination(파일,모니터프린터,메모리):데이터가 최종적으로 도착한는 곳.
+데이터 소스=========
